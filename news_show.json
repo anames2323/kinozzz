@@ -1,0 +1,172 @@
+{
+    "data": [
+        {
+            "id": 86144,
+            "name": "Форт. Возвращение легенды",
+            "year": 2025,
+            "quality": "FHD (1080p)",
+            "genre": "Реальное ТВ",
+            "type": "ТВ-Шоу",
+            "country": "Россия",
+            "poster": "https://img.imgilall.me/movies/franchise/8/6/1/4/4/0/0/0/0/0/610x900_86144.jpg",
+            "imdb": null,
+            "kinopoisk": null
+        },
+        {
+            "id": 87042,
+            "name": "Кондитер нового уровня",
+            "year": 2025,
+            "quality": "HD (720p)",
+            "genre": "Развлекательный",
+            "type": "ТВ-Шоу",
+            "country": "США",
+            "poster": "https://img.imgilall.me/movies/franchise/8/7/0/4/2/0/0/0/0/0/610x900_87042.jpg",
+            "imdb": "6.5",
+            "kinopoisk": null
+        },
+        {
+            "id": 87047,
+            "name": "Я – боксёр",
+            "year": 2025,
+            "quality": "FHD (1080p)",
+            "genre": "Спортивный",
+            "type": "ТВ-Шоу",
+            "country": "Корея Южная",
+            "poster": "https://img.imgilall.me/movies/franchise/8/7/0/4/7/0/0/0/0/0/610x900_87047.jpg",
+            "imdb": "7.8",
+            "kinopoisk": null
+        },
+        {
+            "id": 87082,
+            "name": "Быть Джиганом и Оксаной",
+            "year": 2025,
+            "quality": null,
+            "genre": "Развлекательный",
+            "type": "ТВ-Шоу",
+            "country": "Россия",
+            "poster": "https://img.imgilall.me/movies/franchise/8/7/0/8/2/0/0/0/0/0/610x900_87082.jpeg",
+            "imdb": null,
+            "kinopoisk": null
+        },
+        {
+            "id": 85994,
+            "name": "Дорога",
+            "year": 2025,
+            "quality": "HD (720p)",
+            "genre": "Развлекательный",
+            "type": "ТВ-Шоу",
+            "country": "США",
+            "poster": "https://img.imgilall.me/movies/franchise/8/5/9/9/4/0/0/0/0/0/610x900_85994.jpg",
+            "imdb": null,
+            "kinopoisk": null
+        },
+        {
+            "id": 81325,
+            "name": "Беременна по обману",
+            "year": 2025,
+            "quality": "FHD (1080p)",
+            "genre": "Развлекательный",
+            "type": "ТВ-Шоу",
+            "country": "Россия",
+            "poster": "https://img.imgilall.me/movies/franchise/8/1/3/2/5/0/0/0/0/0/610x900_81325.jpg",
+            "imdb": null,
+            "kinopoisk": null
+        },
+        {
+            "id": 87182,
+            "name": "Выжить за 36 часов с Эдом Халиловым",
+            "year": 2025,
+            "quality": "FHD (1080p)",
+            "genre": "Развлекательный",
+            "type": "ТВ-Шоу",
+            "country": "Россия",
+            "poster": "https://img.imgilall.me/movies/franchise/8/7/1/8/2/0/0/0/0/0/610x900_87182.jpg",
+            "imdb": null,
+            "kinopoisk": null
+        },
+        {
+            "id": 87183,
+            "name": "Цивилизация",
+            "year": 2025,
+            "quality": "FHD (1080p)",
+            "genre": "Развлекательный",
+            "type": "ТВ-Шоу",
+            "country": "Россия",
+            "poster": "https://img.imgilall.me/movies/franchise/8/7/1/8/3/0/0/0/0/0/610x900_87183.jpg",
+            "imdb": null,
+            "kinopoisk": null
+        },
+        {
+            "id": 86388,
+            "name": "Дурацкий покер",
+            "year": 2025,
+            "quality": null,
+            "genre": "Развлекательный",
+            "type": "ТВ-Шоу",
+            "country": "Россия",
+            "poster": "https://img.imgilall.me/movies/franchise/8/6/3/8/8/0/0/0/0/0/610x900_86388.jpg",
+            "imdb": null,
+            "kinopoisk": null
+        },
+        {
+            "id": 86484,
+            "name": "Победители",
+            "year": 2025,
+            "quality": "FHD (1080p)",
+            "genre": "Развлекательный",
+            "type": "ТВ-Шоу",
+            "country": "Россия",
+            "poster": "https://img.imgilall.me/movies/franchise/8/6/4/8/4/0/0/0/0/0/610x900_86484.jpg",
+            "imdb": null,
+            "kinopoisk": null
+        },
+        {
+            "id": 86741,
+            "name": "Команды",
+            "year": 2025,
+            "quality": "FHD (1080p)",
+            "genre": "Развлекательный",
+            "type": "ТВ-Шоу",
+            "country": "Россия",
+            "poster": "https://img.imgilall.me/movies/franchise/8/6/7/4/1/0/0/0/0/0/610x900_86741.jpeg",
+            "imdb": null,
+            "kinopoisk": null
+        },
+        {
+            "id": 87192,
+            "name": "Экстрасенсы смотрят Экстрасенсов",
+            "year": 2025,
+            "quality": "FHD (1080p)",
+            "genre": "Развлекательный",
+            "type": "ТВ-Шоу",
+            "country": "Россия",
+            "poster": "https://img.imgilall.me/movies/franchise/8/7/1/9/2/0/0/0/0/0/610x900_87192.jpg",
+            "imdb": null,
+            "kinopoisk": null
+        },
+        {
+            "id": 86521,
+            "name": "Звезды под капельницей",
+            "year": 2025,
+            "quality": "FHD (1080p)",
+            "genre": "Развлекательный",
+            "type": "ТВ-Шоу",
+            "country": "Россия",
+            "poster": "https://img.imgilall.me/movies/franchise/8/6/5/2/1/0/0/0/0/0/610x900_86521.jpg",
+            "imdb": null,
+            "kinopoisk": null
+        },
+        {
+            "id": 86395,
+            "name": "Браво! Бис!",
+            "year": 2025,
+            "quality": "FHD (1080p)",
+            "genre": "Развлекательный",
+            "type": "ТВ-Шоу",
+            "country": "Россия",
+            "poster": "https://img.imgilall.me/movies/franchise/8/6/3/9/5/0/0/0/0/0/610x900_86395.jpg",
+            "imdb": null,
+            "kinopoisk": null
+        }
+    ]
+}
